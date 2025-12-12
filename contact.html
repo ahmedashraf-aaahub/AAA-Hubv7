@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAA Hub | تواصل معنا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <a href="https://wa.me/201143092375" target="_blank" class="whatsapp-float"><i class="fa-brands fa-whatsapp"></i></a>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="images/logo.png" alt="Logo"></a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">الرئيسية</a>
+                <a href="courses.html" class="nav-link">الكورسات</a>
+                <a href="services.html" class="nav-link">خدماتنا</a>
+                <a href="about.html" class="nav-link">من نحن</a>
+                <a href="contact.html" class="nav-link active">تواصل معنا</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+                <a href="contact-en.html" class="lang-toggle">EN</a>
+                <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h2>تواصل معنا وانضم الآن</h2>
+            <p>املأ البيانات وسيتم تحويلك لواتساب للاشتراك فوراً</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container contact-wrapper">
+            <form id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" class="form-control" placeholder="الاسم بالكامل" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" class="form-control" placeholder="رقم الهاتف (مع كود الدولة)" required>
+                </div>
+                <div class="form-group">
+                    <select id="course" class="form-control" required>
+                        <option value="" disabled selected>اختر الدبلومة التي تريدها</option>
+                        <option value="دبلومة العمل الحر">دبلومة العمل الحر الشاملة</option>
+                        <option value="دبلومة تحليل البيانات">دبلومة تحليل البيانات</option>
+                        <option value="استفسار عام">لدي استفسار آخر</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> إرسال عبر واتساب
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+         <div class="container">
+            <div class="copyright">&copy; 2025 AAA Hub. All Rights Reserved.</div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
